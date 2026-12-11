@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#07080f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<title>maziar-challenge</title>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;500;800;900&family=Unbounded:wght@500;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="bg"></div>
+<div id="dust" aria-hidden="true"></div>
+<a id="homeBtn" href="home.html" aria-label="خانه"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 11l9-8 9 8v10h-6v-6H9v6H3z"/></svg></a>
+<button id="mute" aria-label="صدا">♪</button>
+
+<section id="start" class="screen active">
+  <h1 class="logo" aria-label="maziar challenge"><span class="l1">maziar</span><span class="lane" aria-hidden="true"><i></i></span><span class="l2">challenge</span></h1>
+  <p class="sub">توپ می‌چرخه و پارتنر آینده‌ات رو پیدا می‌کنه</p>
+  <button class="cta" id="btnStart">شروع</button>
+</section>
+
+<section id="pick" class="screen">
+  <h2>تو کدوم‌یکی هستی؟</h2>
+  <div id="chars" class="chars"></div>
+</section>
+
+<section id="game" class="screen">
+  <div id="who" class="who"></div>
+  <div class="stage">
+    <div id="track" class="track"></div>
+    <div id="ball" class="ball"></div>
+  </div>
+  <div class="hero" id="hero">
+    <div id="heroAv"></div>
+    <div class="say" id="say" aria-live="polite"></div>
+    <button class="ghost reroll" id="reroll">اینو نمی‌خوام، دوباره</button>
+  </div>
+</section>
+
+<section id="result" class="screen">
+  <div class="card" id="card"></div>
+  <div class="actions">
+    <button class="cta" id="again">دوباره بچرخ</button>
+    <button class="ghost" id="change">انتخاب شخصیت</button>
+  </div>
+</section>
+
+<script src="js/data.js"></script>
+<script src="js/avatar.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/game.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
